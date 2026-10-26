@@ -1,0 +1,27 @@
+#header {
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    background-color: lightgrey;
+
+}
+
+#header div {
+    margin: 10px;
+}
+
+#body {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-item div{
+    height: 150px;
+    width: 100px;
+}
+
+.flex-item button{
+    height:40px;
+    width: 150px;
+    align-items: center;
+}
